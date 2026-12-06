@@ -72,13 +72,13 @@
     <text x="802" y="33" text-anchor="end" class="qd-font" font-size="10.5" font-weight="700" fill="#94A3B8">2026-12-06</text>
 
     <!-- Quote Lines & Author -->
-    <text x="112" y="66" class="qd-serif" font-size="15" font-style="italic" font-weight="600" fill="#EDF2F7">“Even after the forest burns to ashes, a single seed can choose</text>
-    <text x="112" y="89" class="qd-serif" font-size="15" font-style="italic" font-weight="600" fill="#EDF2F7">to take root and grow again.”</text>
-    <text x="112" y="118" class="qd-serif" font-size="12.5" font-weight="700" fill="#E5C76B">— Druvis III</text>
+    <text x="112" y="66" class="qd-serif" font-size="15" font-style="italic" font-weight="600" fill="#EDF2F7">“Every man takes the limits of his own field of vision for the</text>
+    <text x="112" y="89" class="qd-serif" font-size="15" font-style="italic" font-weight="600" fill="#EDF2F7">limits of the world.”</text>
+    <text x="112" y="118" class="qd-serif" font-size="12.5" font-weight="700" fill="#E5C76B">— Arthur Schopenhauer</text>
 
     <!-- Subtle Footer -->
     <line x1="112" y1="143" x2="802" y2="143" stroke="#242B3B" stroke-width="1" />
-    <text x="112" y="157" class="qd-font" font-size="9.5" font-weight="600" fill="#94A3B8">Preview Mode • Add QUOTES_GIST_ID or QUOTES_GIST_URL to sync your Gist</text>
+    <text x="112" y="157" class="qd-font" font-size="9.5" font-weight="600" fill="#94A3B8">Synced daily from GitHub Gist</text>
     <text x="802" y="157" text-anchor="end" class="qd-serif" font-size="9.5" font-weight="700" fill="#94A3B8">Quote of the Day</text>
   </g>
 
