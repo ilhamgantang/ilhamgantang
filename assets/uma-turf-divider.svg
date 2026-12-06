@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="68" viewBox="0 0 840 68" role="img" aria-label="Uma Musume Night-Race Turf Divider">
+  <defs>
+    <clipPath id="ut-track-clip">
+      <rect x="1" y="1" width="838" height="66" rx="12" ry="12" />
+    </clipPath>
+    <pattern id="ut-turf-stripes" width="60" height="68" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="30" height="68" fill="#1B4D36" />
+      <rect x="30" y="0" width="30" height="68" fill="#215B40" />
+    </pattern>
+    <linearGradient id="ut-gold-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="50%" stop-color="#E5C76B" />
+      <stop offset="100%" stop-color="#D4AF37" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .ut-font {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    @keyframes utSprintAcross {
+      0% { transform: translateX(-55px); }
+      92% { transform: translateX(855px); }
+      100% { transform: translateX(855px); }
+    }
+    @keyframes utGallopBounce {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-4.5px) rotate(2deg); }
+    }
+    @keyframes utDustPuff {
+      0%, 100% { opacity: 0.75; transform: scale(0.85) translateX(0px); }
+      50% { opacity: 0.25; transform: scale(1.25) translateX(-6px); }
+    }
+
+    .ut-runner-x {
+      animation: utSprintAcross 8.5s linear infinite;
+    }
+    .ut-runner-y {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: utGallopBounce 0.34s ease-in-out infinite;
+    }
+    .ut-dust-1 {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: utDustPuff 0.34s ease-out infinite;
+    }
+    .ut-dust-2 {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: utDustPuff 0.34s ease-out 0.17s infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ut-runner-x {
+        animation: none;
+        transform: translateX(410px);
+      }
+      .ut-runner-y,
+      .ut-dust-1,
+      .ut-dust-2 {
+        animation: none;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#ut-track-clip)">
+    <!-- Night Turf Stripes -->
+    <rect x="0" y="0" width="840" height="68" fill="url(#ut-turf-stripes)" />
+
+    <!-- Stadium Floodlight Beams -->
+    <g fill="#E5C76B" opacity="0.08">
+      <polygon points="110,0 180,0 245,68 95,68" />
+      <polygon points="390,0 460,0 525,68 375,68" />
+      <polygon points="660,0 730,0 795,68 645,68" />
+    </g>
+
+    <!-- Twilight Sky & Dark Sandy Track Border -->
+    <rect x="0" y="0" width="840" height="16" fill="#141821" />
+    <rect x="0" y="16" width="840" height="4" fill="#5E5130" />
+    <rect x="0" y="61" width="840" height="7" fill="#5E5130" />
+
+    <!-- Floodlit Rail Fence -->
+    <g fill="#EDF2F7">
+      <rect x="0" y="9" width="840" height="2.6" />
+      <rect x="24" y="6" width="3" height="12" rx="1" />
+      <rect x="94" y="6" width="3" height="12" rx="1" />
+      <rect x="164" y="6" width="3" height="12" rx="1" />
+      <rect x="234" y="6" width="3" height="12" rx="1" />
+      <rect x="304" y="6" width="3" height="12" rx="1" />
+      <rect x="374" y="6" width="3" height="12" rx="1" />
+      <rect x="444" y="6" width="3" height="12" rx="1" />
+      <rect x="514" y="6" width="3" height="12" rx="1" />
+      <rect x="584" y="6" width="3" height="12" rx="1" />
+      <rect x="654" y="6" width="3" height="12" rx="1" />
+      <rect x="724" y="6" width="3" height="12" rx="1" />
+      <rect x="794" y="6" width="3" height="12" rx="1" />
+    </g>
+
+    <!-- Dark Translucent Distance Markers -->
+    <g class="ut-font" font-size="9" font-weight="800">
+      <rect x="28" y="24" width="42" height="14" rx="4" fill="#141821" fill-opacity="0.82" stroke="#34D399" stroke-width="0.8" />
+      <text x="49" y="34" text-anchor="middle" fill="#34D399">START</text>
+
+      <rect x="248" y="24" width="42" height="14" rx="4" fill="#141821" fill-opacity="0.76" />
+      <text x="269" y="34" text-anchor="middle" fill="#EDF2F7">1000m</text>
+
+      <rect x="468" y="24" width="42" height="14" rx="4" fill="#141821" fill-opacity="0.76" />
+      <text x="489" y="34" text-anchor="middle" fill="#EDF2F7">1600m</text>
+
+      <rect x="648" y="24" width="42" height="14" rx="4" fill="#141821" fill-opacity="0.76" />
+      <text x="669" y="34" text-anchor="middle" fill="#EDF2F7">2000m</text>
+    </g>
+
+    <!-- Checkered Goal Line & Golden Goal Flag Post -->
+    <g transform="translate(768, 20)">
+      <rect x="0" y="0" width="5" height="7" fill="#EDF2F7" />
+      <rect x="5" y="0" width="5" height="7" fill="#141821" />
+      <rect x="0" y="7" width="5" height="7" fill="#141821" />
+      <rect x="5" y="7" width="5" height="7" fill="#EDF2F7" />
+      <rect x="0" y="14" width="5" height="7" fill="#EDF2F7" />
+      <rect x="5" y="14" width="5" height="7" fill="#141821" />
+      <rect x="0" y="21" width="5" height="7" fill="#141821" />
+      <rect x="5" y="21" width="5" height="7" fill="#EDF2F7" />
+      <rect x="0" y="28" width="5" height="7" fill="#EDF2F7" />
+      <rect x="5" y="28" width="5" height="7" fill="#141821" />
+      <rect x="0" y="35" width="5" height="7" fill="#141821" />
+      <rect x="5" y="35" width="5" height="7" fill="#EDF2F7" />
+    </g>
+
+    <g transform="translate(784, 22)">
+      <rect x="0" y="0" width="42" height="18" rx="6" fill="url(#ut-gold-shimmer)" stroke="#E5C76B" stroke-width="1" />
+      <text x="21" y="12.5" text-anchor="middle" class="ut-font" font-size="9.5" font-weight="900" fill="#141821">GOAL</text>
+    </g>
+
+    <!-- Animated Chibi Uma Runner (Strictly Nested) -->
+    <g transform="translate(0, 29)">
+      <g class="ut-runner-x">
+        <g class="ut-runner-y">
+          <line x1="-24" y1="9" x2="-10" y2="9" stroke="#EDF2F7" stroke-width="1.8" stroke-linecap="round" opacity="0.85" />
+          <line x1="-29" y1="15" x2="-13" y2="15" stroke="#E5C76B" stroke-width="1.8" stroke-linecap="round" opacity="0.9" />
+
+          <circle class="ut-dust-1" cx="-10" cy="26" r="3.2" fill="#E5C76B" />
+          <circle class="ut-dust-2" cx="-17" cy="24" r="2.4" fill="#EDF2F7" />
+
+          <path d="M 3 16 Q -6 13 -11 19 Q -4 21 3 19 Z" fill="#F472B6" />
+
+          <line x1="8" y1="22" x2="2" y2="29" stroke="#EDF2F7" stroke-width="2.6" stroke-linecap="round" />
+          <line x1="14" y1="22" x2="21" y2="28" stroke="#EDF2F7" stroke-width="2.6" stroke-linecap="round" />
+
+          <rect x="4" y="11" width="14" height="12" rx="5" fill="#F472B6" stroke="#EDF2F7" stroke-width="1.3" />
+          <rect x="7" y="14" width="8" height="4" rx="2" fill="#EDF2F7" />
+
+          <circle cx="13" cy="6.5" r="6.8" fill="#EDF2F7" stroke="#F472B6" stroke-width="1.3" />
+          <polygon points="8,1 10,-6 13,0" fill="#6E5A28" stroke="#EDF2F7" stroke-width="0.9" />
+          <polygon points="13,0 16,-6 18,1" fill="#6E5A28" stroke="#EDF2F7" stroke-width="0.9" />
+          <circle cx="17.5" cy="-2" r="2.2" fill="#E5C76B" stroke="#F472B6" stroke-width="0.8" />
+          <circle cx="16.2" cy="6.5" r="1.2" fill="#141821" />
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Unified Night Border -->
+  <rect x="1" y="1" width="838" height="66" rx="12" ry="12" fill="none" stroke="#2A3244" stroke-width="2" />
+</svg>

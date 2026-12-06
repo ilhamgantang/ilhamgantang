@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="172" viewBox="0 0 840 172" role="img" aria-label="Timekeeper&apos;s Archive Quote of the Day (dark mode)">
+  <defs>
+    <linearGradient id="qd-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141821" />
+      <stop offset="100%" stop-color="#171C27" />
+    </linearGradient>
+    <linearGradient id="qd-accent-bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#E5C76B" />
+    </linearGradient>
+    <clipPath id="qd-card-clip">
+      <rect x="1" y="1" width="838" height="170" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .qd-font {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .qd-serif {
+      font-family: Georgia, "Times New Roman", Times, serif;
+    }
+  </style>
+
+  <g clip-path="url(#qd-card-clip)">
+    <!-- Unified Neutral Canvas -->
+    <rect x="0" y="0" width="840" height="172" fill="url(#qd-bg-grad)" />
+
+    <!-- Antique Gold Left Accent Bar -->
+    <rect x="0" y="0" width="8" height="172" fill="url(#qd-accent-bar)" />
+
+    <!-- Subtle Art-Deco Corner Brackets -->
+    <g stroke="#6E5A28" stroke-width="1.3" fill="none" opacity="0.75">
+      <path d="M 18 22 L 18 14 L 26 14" />
+      <path d="M 822 22 L 822 14 L 814 14" />
+      <path d="M 18 150 L 18 158 L 26 158" />
+      <path d="M 822 150 L 822 158 L 814 158" />
+    </g>
+
+    <!-- Faint Static Gold Storm Rain Margin Lines -->
+    <g opacity="0.38">
+      <line x1="818" y1="80" x2="818" y2="64" stroke="#D4AF37" stroke-width="1.2" stroke-linecap="round" />
+      <circle cx="818" cy="61" r="1.2" fill="#E5C76B" />
+      <line x1="826" y1="114" x2="826" y2="100" stroke="#D4AF37" stroke-width="1.1" stroke-linecap="round" />
+      <circle cx="826" cy="97" r="1.1" fill="#E5C76B" />
+    </g>
+
+    <!-- Left Mini Timekeeper Antique Clockwork Dial -->
+    <g transform="translate(60, 86)">
+      <circle cx="0" cy="0" r="28" fill="#0F131B" stroke="url(#qd-accent-bar)" stroke-width="1.8" />
+      <circle cx="0" cy="0" r="23" fill="none" stroke="#6E5A28" stroke-width="0.9" />
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#D4AF37" stroke-width="1.1" stroke-dasharray="2.5 3.5" />
+
+      <text x="0" y="-17.5" text-anchor="middle" class="qd-serif" font-size="6" font-weight="700" fill="#E5C76B">XII</text>
+      <text x="20" y="2" text-anchor="middle" class="qd-serif" font-size="6" font-weight="700" fill="#E5C76B">III</text>
+      <text x="0" y="22.5" text-anchor="middle" class="qd-serif" font-size="6" font-weight="700" fill="#E5C76B">VI</text>
+      <text x="-20" y="2" text-anchor="middle" class="qd-serif" font-size="6" font-weight="700" fill="#E5C76B">IX</text>
+
+      <!-- Vintage Angled Hands (~11:52) -->
+      <g transform="rotate(-38)">
+        <line x1="0" y1="4" x2="0" y2="-15" stroke="#E5C76B" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <line x1="0" y1="0" x2="9" y2="-5.5" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round" />
+      <circle cx="0" cy="0" r="2.4" fill="#0F131B" stroke="#E5C76B" stroke-width="1.2" />
+    </g>
+
+    <!-- Top Row: Timekeeper Archive Header & Date -->
+    <rect x="112" y="18" width="172" height="22" rx="11" fill="#1C2230" stroke="#6E5A28" stroke-width="1.2" />
+    <polygon points="125,29 129,25 133,29 129,33" fill="#D4AF37" />
+    <text x="140" y="32.5" class="qd-serif" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#E5C76B">TIMEKEEPER&apos;S ARCHIVE</text>
+
+    <text x="802" y="33" text-anchor="end" class="qd-font" font-size="10.5" font-weight="700" fill="#94A3B8">2026-12-06</text>
+
+    <!-- Quote Lines & Author -->
+    <text x="112" y="66" class="qd-serif" font-size="15" font-style="italic" font-weight="600" fill="#EDF2F7">“Even after the forest burns to ashes, a single seed can choose</text>
+    <text x="112" y="89" class="qd-serif" font-size="15" font-style="italic" font-weight="600" fill="#EDF2F7">to take root and grow again.”</text>
+    <text x="112" y="118" class="qd-serif" font-size="12.5" font-weight="700" fill="#E5C76B">— Druvis III</text>
+
+    <!-- Subtle Footer -->
+    <line x1="112" y1="143" x2="802" y2="143" stroke="#242B3B" stroke-width="1" />
+    <text x="112" y="157" class="qd-font" font-size="9.5" font-weight="600" fill="#94A3B8">Preview Mode • Add QUOTES_GIST_ID or QUOTES_GIST_URL to sync your Gist</text>
+    <text x="802" y="157" text-anchor="end" class="qd-serif" font-size="9.5" font-weight="700" fill="#94A3B8">Quote of the Day</text>
+  </g>
+
+  <!-- Unified Outer Border -->
+  <rect x="1" y="1" width="838" height="170" rx="16" ry="16" fill="none" stroke="#2A3244" stroke-width="2" />
+</svg>

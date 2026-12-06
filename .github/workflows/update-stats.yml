@@ -1,0 +1,50 @@
+name: Update Uma Trainer Stats
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/generate-uma-stats.mjs"
+      - "scripts/generate-quote-card.mjs"
+      - ".github/workflows/update-stats.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate Uma Trainer Stats SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: node scripts/generate-uma-stats.mjs
+
+      - name: Generate Quote of the Day SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          QUOTES_GIST_ID: ${{ vars.QUOTES_GIST_ID || secrets.QUOTES_GIST_ID }}
+          QUOTES_GIST_URL: ${{ vars.QUOTES_GIST_URL || secrets.QUOTES_GIST_URL }}
+          QUOTES_GIST_FILENAME: ${{ vars.QUOTES_GIST_FILENAME }}
+        run: node scripts/generate-quote-card.mjs
+
+      - name: Commit and push updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/uma-trainer-stats.svg assets/uma-trainer-stats-light.svg assets/quote-of-the-day.svg assets/quote-of-the-day-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update profile svgs"
+            git push
+          fi

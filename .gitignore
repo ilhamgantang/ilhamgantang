@@ -1,0 +1,11 @@
+# Local environment secrets (never commit tokens)
+.env
+.env.*
+
+# Dependencies & logs
+node_modules/
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db

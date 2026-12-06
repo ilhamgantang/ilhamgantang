@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="336" viewBox="0 0 840 336" role="img" aria-label="Uma Musume Tracen Academy Trainer Stats for ilhamgantang (dark mode)">
+  <defs>
+    <linearGradient id="um-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141821" />
+      <stop offset="100%" stop-color="#171C27" />
+    </linearGradient>
+    <linearGradient id="um-header-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#182924" />
+      <stop offset="100%" stop-color="#1F4035" />
+    </linearGradient>
+    <linearGradient id="um-mood-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F472B6" />
+      <stop offset="100%" stop-color="#DB2777" />
+    </linearGradient>
+    <clipPath id="um-card-clip">
+      <rect x="1" y="1" width="838" height="334" rx="16" ry="16" />
+    </clipPath>
+    <clipPath id="um-langbar-clip">
+      <rect x="0" y="0" width="788" height="10" rx="5" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .um-font {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+  </style>
+
+  <g clip-path="url(#um-card-clip)">
+    <!-- Unified Neutral Canvas -->
+    <rect x="0" y="0" width="840" height="336" fill="url(#um-bg-grad)" />
+
+    <!-- Top Tracen Header Bar -->
+    <rect x="0" y="0" width="840" height="52" fill="url(#um-header-grad)" />
+    <line x1="0" y1="52" x2="840" y2="52" stroke="#34D399" stroke-width="2" />
+
+    <!-- Golden Horseshoe Emblem -->
+    <g transform="translate(34, 26)">
+      <circle cx="0" cy="0" r="14" fill="#141821" stroke="#D4AF37" stroke-width="1.8" />
+      <path d="M -6.5 4.5 C -8.5 -3.5 -4.5 -9 0 -9 C 4.5 -9 8.5 -3.5 6.5 4.5" fill="none" stroke="#E5C76B" stroke-width="2.4" stroke-linecap="round" />
+      <circle cx="0" cy="-2" r="2" fill="#D4AF37" />
+    </g>
+
+    <text x="58" y="24" class="um-font" font-size="13" font-weight="800" letter-spacing="0.8" fill="#EDF2F7">TRACEN ACADEMY // TRAINER STATS</text>
+    <text x="58" y="40" class="um-font" font-size="11" font-weight="700" fill="#34D399">@ilhamgantang</text>
+
+    <!-- Live / Demo Pill -->
+    <g transform="translate(164, 28)">
+      <rect x="0" y="0" width="54" height="16" rx="8" fill="#0F131B" fill-opacity="0.72" />
+      <circle cx="10" cy="8" r="3" fill="#34D399" />
+      <text x="18" y="11" class="um-font" font-size="8.5" font-weight="800" fill="#EDF2F7">DEMO</text>
+    </g>
+
+    <!-- Static Mood Pill -->
+    <g transform="translate(700, 11)">
+      <rect x="0" y="0" width="120" height="30" rx="15" fill="url(#um-mood-grad)" stroke="#EDF2F7" stroke-width="1.6" />
+      <text x="60" y="19" text-anchor="middle" class="um-font" font-size="11.5" font-weight="800" letter-spacing="0.6" fill="#141821">▲▲ GREAT</text>
+    </g>
+
+    <!-- 5 Vertical Uma Stat Cards -->
+
+    <g transform="translate(26, 66)">
+      <rect x="0" y="0" width="148" height="124" rx="12" fill="#1C2230" stroke="#2A3244" stroke-width="1.5" />
+      <rect x="0" y="0" width="148" height="5" rx="2.5" fill="#38BDF8" />
+      <circle cx="15" cy="19" r="4" fill="#38BDF8" />
+      <text x="25" y="22.5" class="um-font" font-size="10.5" font-weight="800" letter-spacing="0.7" fill="#EDF2F7">SPEED</text>
+
+      <!-- Rank Badge -->
+      <rect x="13" y="38" width="38" height="34" rx="8" fill="#F472B6" fill-opacity="0.16" stroke="#F472B6" stroke-width="1.5" />
+      <text x="32" y="62" text-anchor="middle" class="um-font" font-size="19" font-weight="900" fill="#F472B6">B</text>
+
+      <!-- Numeric Stat Value -->
+      <text x="135" y="59" text-anchor="end" class="um-font" font-size="20" font-weight="800" fill="#EDF2F7">482</text>
+      <text x="135" y="76" text-anchor="end" class="um-font" font-size="10.5" font-weight="600" fill="#94A3B8">Commits / yr</text>
+
+      <!-- Progress Track -->
+      <rect x="13" y="96" width="122" height="10" rx="5" fill="#0F131B" />
+      <rect x="13" y="96" width="29" height="10" rx="5" fill="#38BDF8" />
+    </g>
+
+    <g transform="translate(186, 66)">
+      <rect x="0" y="0" width="148" height="124" rx="12" fill="#1C2230" stroke="#2A3244" stroke-width="1.5" />
+      <rect x="0" y="0" width="148" height="5" rx="2.5" fill="#F472B6" />
+      <circle cx="15" cy="19" r="4" fill="#F472B6" />
+      <text x="25" y="22.5" class="um-font" font-size="10.5" font-weight="800" letter-spacing="0.7" fill="#EDF2F7">STAMINA</text>
+
+      <!-- Rank Badge -->
+      <rect x="13" y="38" width="38" height="34" rx="8" fill="#F472B6" fill-opacity="0.16" stroke="#F472B6" stroke-width="1.5" />
+      <text x="32" y="62" text-anchor="middle" class="um-font" font-size="19" font-weight="900" fill="#F472B6">B</text>
+
+      <!-- Numeric Stat Value -->
+      <text x="135" y="59" text-anchor="end" class="um-font" font-size="20" font-weight="800" fill="#EDF2F7">146</text>
+      <text x="135" y="76" text-anchor="end" class="um-font" font-size="10.5" font-weight="600" fill="#94A3B8">12d streak</text>
+
+      <!-- Progress Track -->
+      <rect x="13" y="96" width="122" height="10" rx="5" fill="#0F131B" />
+      <rect x="13" y="96" width="59" height="10" rx="5" fill="#F472B6" />
+    </g>
+
+    <g transform="translate(346, 66)">
+      <rect x="0" y="0" width="148" height="124" rx="12" fill="#1C2230" stroke="#2A3244" stroke-width="1.5" />
+      <rect x="0" y="0" width="148" height="5" rx="2.5" fill="#D4AF37" />
+      <circle cx="15" cy="19" r="4" fill="#D4AF37" />
+      <text x="25" y="22.5" class="um-font" font-size="10.5" font-weight="800" letter-spacing="0.7" fill="#EDF2F7">POWER</text>
+
+      <!-- Rank Badge -->
+      <rect x="13" y="38" width="38" height="34" rx="8" fill="#F472B6" fill-opacity="0.16" stroke="#F472B6" stroke-width="1.5" />
+      <text x="32" y="62" text-anchor="middle" class="um-font" font-size="19" font-weight="900" fill="#F472B6">B</text>
+
+      <!-- Numeric Stat Value -->
+      <text x="135" y="59" text-anchor="end" class="um-font" font-size="20" font-weight="800" fill="#EDF2F7">64</text>
+      <text x="135" y="76" text-anchor="end" class="um-font" font-size="10.5" font-weight="600" fill="#94A3B8">Pull Requests</text>
+
+      <!-- Progress Track -->
+      <rect x="13" y="96" width="122" height="10" rx="5" fill="#0F131B" />
+      <rect x="13" y="96" width="20" height="10" rx="5" fill="#D4AF37" />
+    </g>
+
+    <g transform="translate(506, 66)">
+      <rect x="0" y="0" width="148" height="124" rx="12" fill="#1C2230" stroke="#2A3244" stroke-width="1.5" />
+      <rect x="0" y="0" width="148" height="5" rx="2.5" fill="#7DD3FC" />
+      <circle cx="15" cy="19" r="4" fill="#7DD3FC" />
+      <text x="25" y="22.5" class="um-font" font-size="10.5" font-weight="800" letter-spacing="0.7" fill="#EDF2F7">GUTS</text>
+
+      <!-- Rank Badge -->
+      <rect x="13" y="38" width="38" height="34" rx="8" fill="#F472B6" fill-opacity="0.16" stroke="#F472B6" stroke-width="1.5" />
+      <text x="32" y="62" text-anchor="middle" class="um-font" font-size="19" font-weight="900" fill="#F472B6">B</text>
+
+      <!-- Numeric Stat Value -->
+      <text x="135" y="59" text-anchor="end" class="um-font" font-size="20" font-weight="800" fill="#EDF2F7">92</text>
+      <text x="135" y="76" text-anchor="end" class="um-font" font-size="10.5" font-weight="600" fill="#94A3B8">Reviews &amp; Issues</text>
+
+      <!-- Progress Track -->
+      <rect x="13" y="96" width="122" height="10" rx="5" fill="#0F131B" />
+      <rect x="13" y="96" width="28" height="10" rx="5" fill="#7DD3FC" />
+    </g>
+
+    <g transform="translate(666, 66)">
+      <rect x="0" y="0" width="148" height="124" rx="12" fill="#1C2230" stroke="#2A3244" stroke-width="1.5" />
+      <rect x="0" y="0" width="148" height="5" rx="2.5" fill="#34D399" />
+      <circle cx="15" cy="19" r="4" fill="#34D399" />
+      <text x="25" y="22.5" class="um-font" font-size="10.5" font-weight="800" letter-spacing="0.7" fill="#EDF2F7">WIT</text>
+
+      <!-- Rank Badge -->
+      <rect x="13" y="38" width="38" height="34" rx="8" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-width="1.5" />
+      <text x="32" y="62" text-anchor="middle" class="um-font" font-size="19" font-weight="900" fill="#34D399">C</text>
+
+      <!-- Numeric Stat Value -->
+      <text x="135" y="59" text-anchor="end" class="um-font" font-size="20" font-weight="800" fill="#EDF2F7">14</text>
+      <text x="135" y="76" text-anchor="end" class="um-font" font-size="10.5" font-weight="600" fill="#94A3B8">Contributed</text>
+
+      <!-- Progress Track -->
+      <rect x="13" y="96" width="122" height="10" rx="5" fill="#0F131B" />
+      <rect x="13" y="96" width="26" height="10" rx="5" fill="#34D399" />
+    </g>
+
+    <!-- Stack Aptitude / Top Languages -->
+    <text x="26" y="212" class="um-font" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#34D399">STACK APTITUDE // TOP LANGUAGES</text>
+    <text x="814" y="212" text-anchor="end" class="um-font" font-size="10" font-weight="600" fill="#94A3B8">Share by repository bytes</text>
+
+    <g transform="translate(26, 222)" clip-path="url(#um-langbar-clip)">
+      <rect x="0" y="0" width="331" height="10" fill="#00ADD8" />
+        <rect x="331" y="0" width="221" height="10" fill="#3178C6" />
+        <rect x="552" y="0" width="110" height="10" fill="#F1E05A" />
+        <rect x="662" y="0" width="79" height="10" fill="#89E051" />
+        <rect x="741" y="0" width="47" height="10" fill="#384D54" />
+    </g>
+
+
+    <g transform="translate(26, 242)">
+      <rect x="0" y="0" width="150" height="38" rx="9" fill="#1C2230" stroke="#2A3244" stroke-width="1.3" />
+      <circle cx="14" cy="19" r="5" fill="#00ADD8" />
+      <text x="25" y="17" class="um-font" font-size="11.2" font-weight="700" fill="#EDF2F7">Go</text>
+      <text x="25" y="30.5" class="um-font" font-size="10.2" font-weight="600" fill="#94A3B8">42%</text>
+      <rect x="120" y="8" width="22" height="22" rx="6" fill="#D4AF37" fill-opacity="0.16" stroke="#D4AF37" stroke-width="1.2" />
+      <text x="131" y="23" text-anchor="middle" class="um-font" font-size="12" font-weight="900" fill="#D4AF37">S</text>
+    </g>
+
+    <g transform="translate(185.5, 242)">
+      <rect x="0" y="0" width="150" height="38" rx="9" fill="#1C2230" stroke="#2A3244" stroke-width="1.3" />
+      <circle cx="14" cy="19" r="5" fill="#3178C6" />
+      <text x="25" y="17" class="um-font" font-size="11.2" font-weight="700" fill="#EDF2F7">TypeScript</text>
+      <text x="25" y="30.5" class="um-font" font-size="10.2" font-weight="600" fill="#94A3B8">28%</text>
+      <rect x="120" y="8" width="22" height="22" rx="6" fill="#F472B6" fill-opacity="0.16" stroke="#F472B6" stroke-width="1.2" />
+      <text x="131" y="23" text-anchor="middle" class="um-font" font-size="12" font-weight="900" fill="#F472B6">A</text>
+    </g>
+
+    <g transform="translate(345, 242)">
+      <rect x="0" y="0" width="150" height="38" rx="9" fill="#1C2230" stroke="#2A3244" stroke-width="1.3" />
+      <circle cx="14" cy="19" r="5" fill="#F1E05A" />
+      <text x="25" y="17" class="um-font" font-size="11.2" font-weight="700" fill="#EDF2F7">JavaScript</text>
+      <text x="25" y="30.5" class="um-font" font-size="10.2" font-weight="600" fill="#94A3B8">14%</text>
+      <rect x="120" y="8" width="22" height="22" rx="6" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1.2" />
+      <text x="131" y="23" text-anchor="middle" class="um-font" font-size="12" font-weight="900" fill="#38BDF8">B</text>
+    </g>
+
+    <g transform="translate(504.5, 242)">
+      <rect x="0" y="0" width="150" height="38" rx="9" fill="#1C2230" stroke="#2A3244" stroke-width="1.3" />
+      <circle cx="14" cy="19" r="5" fill="#89E051" />
+      <text x="25" y="17" class="um-font" font-size="11.2" font-weight="700" fill="#EDF2F7">Shell</text>
+      <text x="25" y="30.5" class="um-font" font-size="10.2" font-weight="600" fill="#94A3B8">10%</text>
+      <rect x="120" y="8" width="22" height="22" rx="6" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1.2" />
+      <text x="131" y="23" text-anchor="middle" class="um-font" font-size="12" font-weight="900" fill="#38BDF8">B</text>
+    </g>
+
+    <g transform="translate(664, 242)">
+      <rect x="0" y="0" width="150" height="38" rx="9" fill="#1C2230" stroke="#2A3244" stroke-width="1.3" />
+      <circle cx="14" cy="19" r="5" fill="#384D54" />
+      <text x="25" y="17" class="um-font" font-size="11.2" font-weight="700" fill="#EDF2F7">Dockerfile</text>
+      <text x="25" y="30.5" class="um-font" font-size="10.2" font-weight="600" fill="#94A3B8">6%</text>
+      <rect x="120" y="8" width="22" height="22" rx="6" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-width="1.2" />
+      <text x="131" y="23" text-anchor="middle" class="um-font" font-size="12" font-weight="900" fill="#34D399">C</text>
+    </g>
+
+    <!-- Footer with Condition Status Note -->
+    <line x1="26" y1="298" x2="814" y2="298" stroke="#242B3B" stroke-width="1" />
+    <text x="26" y="318" class="um-font" font-size="10.5" font-style="italic" font-weight="600" fill="#34D399">Peak form — consistent commits over the last 14 days.</text>
+    <text x="814" y="318" text-anchor="end" class="um-font" font-size="9.5" font-weight="600" fill="#94A3B8">Preview Mode • Run GitHub Action for live stats</text>
+  </g>
+
+  <!-- Unified Outer Border -->
+  <rect x="1" y="1" width="838" height="334" rx="16" ry="16" fill="none" stroke="#2A3244" stroke-width="2" />
+</svg>
