@@ -43,7 +43,7 @@ Just a guy who likes breaking things on a headless Linux box, brewing coffee, an
 
 <!-- Replace # with your GitHub Gist URL -->
 <p align="center">
-  <sub>Browse the full collection in my <a href="#">Quotes Gist</a></sub>
+  <sub>Browse the full collection in my <a href="https://gist.githubusercontent.com/mochfauzanakr/0234a76999a6fd80794ac13ad749f102/raw/e681834dd83f7d495161de366d13e70b24eeca47/bonjour%2520quotes">Quotes Gist</a></sub>
 </p>
 
 <p align="center">
