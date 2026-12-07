@@ -6,15 +6,15 @@
   </picture>
 </p>
 
-Just a guy who likes breaking things on a headless Linux box, brewing coffee, and occasionally writing code that actually works. This is my personal corner of GitHub—no corporate buzzwords, just side projects, configs, and experiments.
+Just a guy who likes breaking things on a headless Linux box, brewing coffee, and occasionally writing code that might actually works XD. This is my personal corner of GitHub, just side projects, configs, and experiments.
 
 ---
 
 ### ☕ Outside the Terminal
-- **Coffee & Tea:** Brewing small-batch specialty beans (cold brew, French press, kopi tubruk) and loose-leaf teas/tisanes.
-- **Music:** Jumping between rock, post-rock, and classical piano/violin (Chopin's *Ballade No. 1* is always on rotation).
+- **Coffee & Tea:** Brewing small-batch specialty beans (cold brew, French press, kopi tubruk indonesia classic ofc) and loose-leaf teas.
+- **Music:** Jumping between indienesia, edm, and classical piano.
 - **Reading & Writing:** Existentialism, history, and writing grounded micro-poetry.
-- **Games:** Minecraft (modded), Roblox, *Reverse: 1999*, *Blue Archive*, *Uma Musume: Pretty Derby*, and *Honkai: Star Rail*.
+- **Games:** Minecraft , Roblox, *Reverse: 1999*, *Blue Archive*, *Uma Musume: Pretty Derby*, and other gacha games.
 - **Fragrances:** Collecting soft, powdery, clean, and coffee/gourmand scents.
 
 <p align="center">
@@ -41,7 +41,6 @@ Just a guy who likes breaking things on a headless Linux box, brewing coffee, an
   </picture>
 </p>
 
-<!-- Replace # with your GitHub Gist URL -->
 <p align="center">
   <sub>Browse the full collection in my <a href="https://gist.githubusercontent.com/mochfauzanakr/0234a76999a6fd80794ac13ad749f102/raw/e681834dd83f7d495161de366d13e70b24eeca47/bonjour%2520quotes">Quotes Gist</a></sub>
 </p>
