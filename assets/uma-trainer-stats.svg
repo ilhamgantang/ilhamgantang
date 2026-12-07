@@ -70,7 +70,7 @@
       <text x="32" y="62" text-anchor="middle" class="um-font" font-size="19" font-weight="900" fill="#7DD3FC">F</text>
 
       <!-- Numeric Stat Value -->
-      <text x="135" y="59" text-anchor="end" class="um-font" font-size="20" font-weight="800" fill="#EDF2F7">10</text>
+      <text x="135" y="59" text-anchor="end" class="um-font" font-size="20" font-weight="800" fill="#EDF2F7">11</text>
       <text x="135" y="76" text-anchor="end" class="um-font" font-size="10.5" font-weight="600" fill="#94A3B8">Commits / yr</text>
 
       <!-- Progress Track -->
@@ -159,9 +159,9 @@
     <text x="814" y="212" text-anchor="end" class="um-font" font-size="10" font-weight="600" fill="#94A3B8">Share by repository bytes</text>
 
     <g transform="translate(26, 222)" clip-path="url(#um-langbar-clip)">
-      <rect x="0" y="0" width="471" height="10" fill="#3178c6" />
-        <rect x="471" y="0" width="294" height="10" fill="#00ADD8" />
-        <rect x="765" y="0" width="22" height="10" fill="#f1e05a" />
+      <rect x="0" y="0" width="459" height="10" fill="#3178c6" />
+        <rect x="459" y="0" width="307" height="10" fill="#00ADD8" />
+        <rect x="766" y="0" width="21" height="10" fill="#f1e05a" />
         <rect x="787" y="0" width="1" height="10" fill="#663399" />
     </g>
 
@@ -170,7 +170,7 @@
       <rect x="0" y="0" width="150" height="38" rx="9" fill="#1C2230" stroke="#2A3244" stroke-width="1.3" />
       <circle cx="14" cy="19" r="5" fill="#3178c6" />
       <text x="25" y="17" class="um-font" font-size="11.2" font-weight="700" fill="#EDF2F7">TypeScript</text>
-      <text x="25" y="30.5" class="um-font" font-size="10.2" font-weight="600" fill="#94A3B8">59.8%</text>
+      <text x="25" y="30.5" class="um-font" font-size="10.2" font-weight="600" fill="#94A3B8">58.3%</text>
       <rect x="120" y="8" width="22" height="22" rx="6" fill="#D4AF37" fill-opacity="0.16" stroke="#D4AF37" stroke-width="1.2" />
       <text x="131" y="23" text-anchor="middle" class="um-font" font-size="12" font-weight="900" fill="#D4AF37">S</text>
     </g>
@@ -179,7 +179,7 @@
       <rect x="0" y="0" width="150" height="38" rx="9" fill="#1C2230" stroke="#2A3244" stroke-width="1.3" />
       <circle cx="14" cy="19" r="5" fill="#00ADD8" />
       <text x="25" y="17" class="um-font" font-size="11.2" font-weight="700" fill="#EDF2F7">Go</text>
-      <text x="25" y="30.5" class="um-font" font-size="10.2" font-weight="600" fill="#94A3B8">37.3%</text>
+      <text x="25" y="30.5" class="um-font" font-size="10.2" font-weight="600" fill="#94A3B8">38.9%</text>
       <rect x="120" y="8" width="22" height="22" rx="6" fill="#D4AF37" fill-opacity="0.16" stroke="#D4AF37" stroke-width="1.2" />
       <text x="131" y="23" text-anchor="middle" class="um-font" font-size="12" font-weight="900" fill="#D4AF37">S</text>
     </g>
@@ -188,7 +188,7 @@
       <rect x="0" y="0" width="150" height="38" rx="9" fill="#1C2230" stroke="#2A3244" stroke-width="1.3" />
       <circle cx="14" cy="19" r="5" fill="#f1e05a" />
       <text x="25" y="17" class="um-font" font-size="11.2" font-weight="700" fill="#EDF2F7">JavaScript</text>
-      <text x="25" y="30.5" class="um-font" font-size="10.2" font-weight="600" fill="#94A3B8">2.8%</text>
+      <text x="25" y="30.5" class="um-font" font-size="10.2" font-weight="600" fill="#94A3B8">2.7%</text>
       <rect x="120" y="8" width="22" height="22" rx="6" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-width="1.2" />
       <text x="131" y="23" text-anchor="middle" class="um-font" font-size="12" font-weight="900" fill="#34D399">C</text>
     </g>
@@ -205,7 +205,7 @@
     <!-- Footer with Condition Status Note -->
     <line x1="26" y1="298" x2="814" y2="298" stroke="#242B3B" stroke-width="1" />
     <text x="26" y="318" class="um-font" font-size="10.5" font-style="italic" font-weight="600" fill="#34D399">Steady pace — keeping momentum across recent projects.</text>
-    <text x="814" y="318" text-anchor="end" class="um-font" font-size="9.5" font-weight="600" fill="#94A3B8">Updated 2026-12-06 UTC</text>
+    <text x="814" y="318" text-anchor="end" class="um-font" font-size="9.5" font-weight="600" fill="#94A3B8">Updated 2026-12-07 UTC</text>
   </g>
 
   <!-- Unified Outer Border -->

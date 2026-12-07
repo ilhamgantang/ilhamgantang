@@ -69,12 +69,12 @@
     <polygon points="125,29 129,25 133,29 129,33" fill="#B4861C" />
     <text x="140" y="32.5" class="qdl-serif" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#9A6F10">TIMEKEEPER&apos;S ARCHIVE</text>
 
-    <text x="802" y="33" text-anchor="end" class="qdl-font" font-size="10.5" font-weight="700" fill="#64748B">2026-12-06</text>
+    <text x="802" y="33" text-anchor="end" class="qdl-font" font-size="10.5" font-weight="700" fill="#64748B">2026-12-07</text>
 
     <!-- Quote Lines & Author -->
-    <text x="112" y="66" class="qdl-serif" font-size="15" font-style="italic" font-weight="600" fill="#0F172A">“Every man takes the limits of his own field of vision for the</text>
-    <text x="112" y="89" class="qdl-serif" font-size="15" font-style="italic" font-weight="600" fill="#0F172A">limits of the world.”</text>
-    <text x="112" y="118" class="qdl-serif" font-size="12.5" font-weight="700" fill="#9A6F10">— Arthur Schopenhauer</text>
+    <text x="112" y="66" class="qdl-serif" font-size="15" font-style="italic" font-weight="600" fill="#0F172A">“Rules for happiness: something to do, someone to love, something</text>
+    <text x="112" y="89" class="qdl-serif" font-size="15" font-style="italic" font-weight="600" fill="#0F172A">to hope for.”</text>
+    <text x="112" y="118" class="qdl-serif" font-size="12.5" font-weight="700" fill="#9A6F10">— Immanuel Kant</text>
 
     <!-- Subtle Footer -->
     <line x1="112" y1="143" x2="802" y2="143" stroke="#E2E8F0" stroke-width="1" />
