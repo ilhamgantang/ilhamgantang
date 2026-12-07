@@ -11,7 +11,7 @@ Just a guy who likes breaking things on a headless Linux box, brewing coffee, an
 ---
 
 ### ☕ Outside the Terminal
-- **Coffee & Tea:** Brewing small-batch specialty beans (cold brew, French press, kopi tubruk indonesia classic ofc) and loose-leaf teas.
+- **Coffee & Tea:** Brewing small-batch specialty beans (cold brew, French press, kopi tubruk indonesian classic ofc) and loose-leaf teas.
 - **Music:** Jumping between indienesia, edm, and classical piano.
 - **Reading & Writing:** Existentialism, history, and writing grounded micro-poetry.
 - **Games:** Minecraft , Roblox, *Reverse: 1999*, *Blue Archive*, *Uma Musume: Pretty Derby*, and other gacha games.
