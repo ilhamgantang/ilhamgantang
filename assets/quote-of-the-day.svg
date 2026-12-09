@@ -69,12 +69,12 @@
     <polygon points="125,29 129,25 133,29 129,33" fill="#D4AF37" />
     <text x="140" y="32.5" class="qd-serif" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#E5C76B">TIMEKEEPER&apos;S ARCHIVE</text>
 
-    <text x="802" y="33" text-anchor="end" class="qd-font" font-size="10.5" font-weight="700" fill="#94A3B8">2026-12-08</text>
+    <text x="802" y="33" text-anchor="end" class="qd-font" font-size="10.5" font-weight="700" fill="#94A3B8">2026-12-09</text>
 
     <!-- Quote Lines & Author -->
-    <text x="112" y="66" class="qd-serif" font-size="15" font-style="italic" font-weight="600" fill="#EDF2F7">“Pain and suffering are always inevitable for a large</text>
-    <text x="112" y="89" class="qd-serif" font-size="15" font-style="italic" font-weight="600" fill="#EDF2F7">intelligence and a deep heart.”</text>
-    <text x="112" y="118" class="qd-serif" font-size="12.5" font-weight="700" fill="#E5C76B">— Fyodor Dostoevsky</text>
+    <text x="112" y="66" class="qd-serif" font-size="15" font-style="italic" font-weight="600" fill="#EDF2F7">“It is not that I am mad, it is only that my head is different</text>
+    <text x="112" y="89" class="qd-serif" font-size="15" font-style="italic" font-weight="600" fill="#EDF2F7">from yours.”</text>
+    <text x="112" y="118" class="qd-serif" font-size="12.5" font-weight="700" fill="#E5C76B">— Diogenes of Sinope</text>
 
     <!-- Subtle Footer -->
     <line x1="112" y1="143" x2="802" y2="143" stroke="#242B3B" stroke-width="1" />
