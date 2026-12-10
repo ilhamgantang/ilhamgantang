@@ -69,11 +69,11 @@
     <polygon points="125,29 129,25 133,29 129,33" fill="#D4AF37" />
     <text x="140" y="32.5" class="qd-serif" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#E5C76B">TIMEKEEPER&apos;S ARCHIVE</text>
 
-    <text x="802" y="33" text-anchor="end" class="qd-font" font-size="10.5" font-weight="700" fill="#94A3B8">2026-12-09</text>
+    <text x="802" y="33" text-anchor="end" class="qd-font" font-size="10.5" font-weight="700" fill="#94A3B8">2026-12-10</text>
 
     <!-- Quote Lines & Author -->
-    <text x="112" y="66" class="qd-serif" font-size="15" font-style="italic" font-weight="600" fill="#EDF2F7">“While we wait for life, life passes.”</text>
-    <text x="112" y="95" class="qd-serif" font-size="12.5" font-weight="700" fill="#E5C76B">— Seneca</text>
+    <text x="112" y="66" class="qd-serif" font-size="15" font-style="italic" font-weight="600" fill="#EDF2F7">“Every man is born as many men and dies as a single one.”</text>
+    <text x="112" y="95" class="qd-serif" font-size="12.5" font-weight="700" fill="#E5C76B">— Martin Heidegger</text>
 
     <!-- Subtle Footer -->
     <line x1="112" y1="120" x2="802" y2="120" stroke="#242B3B" stroke-width="1" />
