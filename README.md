@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-Just a guy who likes breaking things on a headless Linux box, brewing coffee, and occasionally writing code that might actually works XD. This is my personal corner of GitHub, just side projects, configs, and experiments.
+Just a guy who likes breaking things on a homelab(frequently), brewing coffee, and occasionally writing code that might actually works XD. This is my personal corner of GitHub, just side projects, configs, and experiments.
 
 ---
 
