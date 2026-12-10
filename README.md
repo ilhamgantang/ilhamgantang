@@ -13,7 +13,7 @@ Just a guy who likes breaking things on a homelab(frequently), brewing coffee, a
 ### ☕ Outside the Terminal
 - **Coffee & Tea:** Brewing small-batch specialty beans (cold brew, French press, kopi tubruk indonesian classic ofc) and loose-leaf teas.
 - **Music:** Jumping between indienesia, edm, and classical piano.
-- **Reading & Writing:** Existentialism, history, and writing grounded micro-poetry.
+- **Reading & Writing:** Existentialism, history, novel(especially from pramoedya ananta toer)and writing poetry.
 - **Games:** Minecraft , Roblox, *Reverse: 1999*, *Blue Archive*, *Uma Musume: Pretty Derby*, and other gacha games.
 - **Fragrances:** Collecting soft, powdery, clean, and coffee/gourmand scents.
 
