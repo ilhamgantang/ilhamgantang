@@ -90,7 +90,7 @@
 
       <!-- Numeric Stat Value -->
       <text x="135" y="59" text-anchor="end" class="uml-font" font-size="20" font-weight="800" fill="#0F172A">16</text>
-      <text x="135" y="76" text-anchor="end" class="uml-font" font-size="10.5" font-weight="600" fill="#64748B">7d streak</text>
+      <text x="135" y="76" text-anchor="end" class="uml-font" font-size="10.5" font-weight="600" fill="#64748B">0d streak</text>
 
       <!-- Progress Track -->
       <rect x="13" y="96" width="122" height="10" rx="5" fill="#E2E8F0" />
@@ -205,7 +205,7 @@
     <!-- Footer with Condition Status Note -->
     <line x1="26" y1="298" x2="814" y2="298" stroke="#E2E8F0" stroke-width="1" />
     <text x="26" y="318" class="uml-font" font-size="10.5" font-style="italic" font-weight="600" fill="#059669">Peak form — consistent commits over the last 14 days.</text>
-    <text x="814" y="318" text-anchor="end" class="uml-font" font-size="9.5" font-weight="600" fill="#64748B">Updated 2026-12-11 UTC</text>
+    <text x="814" y="318" text-anchor="end" class="uml-font" font-size="9.5" font-weight="600" fill="#64748B">Updated 2026-12-12 UTC</text>
   </g>
 
   <!-- Unified Outer Border -->
