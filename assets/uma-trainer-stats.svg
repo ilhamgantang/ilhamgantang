@@ -205,7 +205,7 @@
     <!-- Footer with Condition Status Note -->
     <line x1="26" y1="298" x2="814" y2="298" stroke="#242B3B" stroke-width="1" />
     <text x="26" y="318" class="um-font" font-size="10.5" font-style="italic" font-weight="600" fill="#34D399">Steady pace — keeping momentum across recent projects.</text>
-    <text x="814" y="318" text-anchor="end" class="um-font" font-size="9.5" font-weight="600" fill="#94A3B8">Updated 2026-12-24 UTC</text>
+    <text x="814" y="318" text-anchor="end" class="um-font" font-size="9.5" font-weight="600" fill="#94A3B8">Updated 2026-12-25 UTC</text>
   </g>
 
   <!-- Unified Outer Border -->
